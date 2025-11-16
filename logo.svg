@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="brainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#7ED321;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5A623;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Brain outline -->
+  <path d="M 100 40 Q 140 40 150 60 Q 160 80 155 100 Q 150 120 140 130 Q 130 140 120 145 Q 110 150 100 150 Q 90 150 80 145 Q 70 140 60 130 Q 50 120 45 100 Q 40 80 50 60 Q 60 40 100 40 Z" 
+        fill="none" stroke="url(#brainGrad)" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- Neural connections inside brain -->
+  <circle cx="80" cy="70" r="8" fill="#4A90E2"/>
+  <circle cx="120" cy="70" r="8" fill="#7ED321"/>
+  <circle cx="100" cy="95" r="8" fill="#F5A623"/>
+  <circle cx="75" cy="110" r="6" fill="#4A90E2" opacity="0.8"/>
+  <circle cx="125" cy="110" r="6" fill="#7ED321" opacity="0.8"/>
+  
+  <!-- Connection lines -->
+  <line x1="80" y1="70" x2="100" y2="95" stroke="#4A90E2" stroke-width="3" opacity="0.6"/>
+  <line x1="120" y1="70" x2="100" y2="95" stroke="#7ED321" stroke-width="3" opacity="0.6"/>
+  <line x1="100" y1="95" x2="75" y2="110" stroke="#F5A623" stroke-width="3" opacity="0.6"/>
+  <line x1="100" y1="95" x2="125" y2="110" stroke="#F5A623" stroke-width="3" opacity="0.6"/>
+  
+  <!-- Circuit pattern -->
+  <path d="M 65 85 L 70 85 L 70 90 M 130 85 L 135 85 L 135 90" 
+        stroke="url(#brainGrad)" stroke-width="2" fill="none" opacity="0.7"/>
+  
+  <!-- AI text below -->
+  <text x="100" y="175" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="url(#brainGrad)" text-anchor="middle">AI</text>
+</svg>

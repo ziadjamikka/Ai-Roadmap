@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Machine Learning Roadmap</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI & Machine Learning Roadmap</h1>
+            <p class="subtitle">A comprehensive journey from mathematical foundations to advanced deep learning</p>
+        </header>
+
+        <div class="timeline">
+            <div class="timeline-item">Round 1: Mathematics</div>
+            <div class="timeline-arrow">→</div>
+            <div class="timeline-item">Round 2: Machine Learning</div>
+            <div class="timeline-arrow">→</div>
+            <div class="timeline-item">Round 3: Neural Networks</div>
+            <div class="timeline-arrow">→</div>
+            <div class="timeline-item">Round 4: Computer Vision</div>
+            <div class="timeline-arrow">→</div>
+            <div class="timeline-item">Round 5: NLP</div>
+            <div class="timeline-arrow">→</div>
+            <div class="timeline-item">Round 6: Advanced Topics</div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-button active" onclick="openTab(event, 'round1')">Round 1: Mathematics</button>
+            <button class="tab-button" onclick="openTab(event, 'round2')">Round 2: Machine Learning</button>
+            <button class="tab-button" onclick="openTab(event, 'round3')">Round 3: Neural Networks</button>
+            <button class="tab-button" onclick="openTab(event, 'round4')">Round 4: Computer Vision</button>
+            <button class="tab-button" onclick="openTab(event, 'round5')">Round 5: NLP</button>
+            <button class="tab-button" onclick="openTab(event, 'round6')">Round 6: Advanced Topics</button>
+        </div>
+
+        <div id="round1" class="tab-content active">
+            <div class="round-header">
+                <h2>Round 1: Mathematical Foundations & Python Programming</h2>
+            </div>
+            <p class="round-description">Building a strong mathematical foundation alongside Python programming skills essential for implementing machine learning algorithms</p>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Linear Algebra</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Vectors & Matrices</h4>
+                        <ul>
+                            <li>Operations (addition, multiplication, transpose)</li>
+                            <li>Dot product & Cross product</li>
+                            <li>Matrix decomposition (LU, QR)</li>
+                            <li>Eigenvalues & Eigenvectors</li>
+                            <li>Applications in PCA</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Vector Spaces</h4>
+                        <ul>
+                            <li>Linear independence</li>
+                            <li>Basis & Span</li>
+                            <li>Matrix Factorization</li>
+                            <li>SVD (Singular Value Decomposition)</li>
+                            <li>Applications in dimensionality reduction</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> PCA Implementation
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Calculus & Optimization</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Derivatives & Gradients</h4>
+                        <ul>
+                            <li>Partial derivatives</li>
+                            <li>Chain rule (basics for backpropagation)</li>
+                            <li>Gradient vector</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Optimization Basics</h4>
+                        <ul>
+                            <li>Gradient Descent</li>
+                            <li>Learning rate & convergence</li>
+                            <li>Local vs Global minima</li>
+                            <li>Jacobian & Hessian matrices</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Gradient Descent from Scratch
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Probability & Statistics</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Probability Fundamentals</h4>
+                        <ul>
+                            <li>Conditional probability</li>
+                            <li>Bayes' theorem</li>
+                            <li>Random variables (discrete & continuous)</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Distributions & Inference</h4>
+                        <ul>
+                            <li>Normal, Bernoulli, Binomial distributions</li>
+                            <li>Central Limit Theorem</li>
+                            <li>Maximum Likelihood Estimation (MLE)</li>
+                            <li>MAP (Maximum A Posteriori)</li>
+                            <li>Hypothesis Testing</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Statistical Analysis Application
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Python Basics</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Python Fundamentals</h4>
+                        <ul>
+                            <li>Variables, Data Types & Operators</li>
+                            <li>Control Flow (if, for, while)</li>
+                            <li>Functions & Lambda expressions</li>
+                            <li>Lists, Tuples, Dictionaries, Sets</li>
+                            <li>List Comprehensions</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>OOP & File Handling</h4>
+                        <ul>
+                            <li>Classes & Objects</li>
+                            <li>Inheritance & Polymorphism</li>
+                            <li>File I/O operations</li>
+                            <li>Exception Handling</li>
+                            <li>Modules & Packages</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Build a Data Processing Tool
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>NumPy for Numerical Computing</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>NumPy Arrays</h4>
+                        <ul>
+                            <li>Array creation & indexing</li>
+                            <li>Array operations & broadcasting</li>
+                            <li>Reshaping & slicing</li>
+                            <li>Mathematical operations</li>
+                            <li>Linear algebra with NumPy</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Advanced NumPy</h4>
+                        <ul>
+                            <li>Random number generation</li>
+                            <li>Statistical functions</li>
+                            <li>Matrix operations</li>
+                            <li>Vectorization techniques</li>
+                            <li>Performance optimization</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Matrix Operations Implementation
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Pandas for Data Manipulation</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>DataFrames & Series</h4>
+                        <ul>
+                            <li>Creating & loading data</li>
+                            <li>Data selection & filtering</li>
+                            <li>Handling missing data</li>
+                            <li>Data aggregation & grouping</li>
+                            <li>Merging & joining datasets</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Data Cleaning & Transformation</h4>
+                        <ul>
+                            <li>Data type conversion</li>
+                            <li>String operations</li>
+                            <li>Date & time handling</li>
+                            <li>Apply & map functions</li>
+                            <li>Pivot tables & reshaping</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Data Cleaning & Analysis Pipeline
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Matplotlib for Data Visualization</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Basic Plotting</h4>
+                        <ul>
+                            <li>Line plots & scatter plots</li>
+                            <li>Bar charts & histograms</li>
+                            <li>Subplots & figure customization</li>
+                            <li>Labels, titles & legends</li>
+                            <li>Color maps & styles</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Advanced Visualization</h4>
+                        <ul>
+                            <li>Heatmaps & contour plots</li>
+                            <li>3D plotting</li>
+                            <li>Seaborn integration</li>
+                            <li>Statistical visualizations</li>
+                            <li>Saving & exporting figures</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Interactive Data Dashboard
+                </div>
+            </div>
+        </div>
+
+        <div id="round2" class="tab-content">
+            <div class="round-header">
+                <h2>Round 2: Machine Learning Fundamentals</h2>
+            </div>
+            <p class="round-description">Learn fundamental machine learning algorithms with a focus on deep mathematical understanding</p>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Supervised Learning - Regression</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Linear Regression</h4>
+                        <ul>
+                            <li>Mathematical derivation</li>
+                            <li>Normal equation vs Gradient Descent</li>
+                            <li>Regularization (L1/L2)</li>
+                            <li>Polynomial Regression</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Evaluation Metrics</h4>
+                        <ul>
+                            <li>MSE, RMSE, MAE</li>
+                            <li>R² Score</li>
+                            <li>Feature Engineering</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> House Price Prediction with Feature Engineering
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Supervised Learning - Classification</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Logistic Regression</h4>
+                        <ul>
+                            <li>Sigmoid function</li>
+                            <li>Cross-entropy loss</li>
+                            <li>Mathematical derivation</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Decision Trees & Ensemble Methods</h4>
+                        <ul>
+                            <li>Entropy & Information Gain</li>
+                            <li>Gini Index</li>
+                            <li>Random Forests</li>
+                            <li>Bagging vs Boosting</li>
+                            <li>Gradient Boosting (XGBoost basics)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Binary Classification (e.g., Disease Prediction)
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Advanced ML Algorithms</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>SVM & KNN</h4>
+                        <ul>
+                            <li>Support Vector Machines</li>
+                            <li>Kernel trick</li>
+                            <li>Lagrange multipliers</li>
+                            <li>K-Nearest Neighbors</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Advanced Concepts</h4>
+                        <ul>
+                            <li>Bias-Variance Tradeoff</li>
+                            <li>Cross-validation techniques</li>
+                            <li>Model comparison</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Multi-class Classification with Model Comparison
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Unsupervised Learning</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Clustering</h4>
+                        <ul>
+                            <li>K-Means (mathematical derivation)</li>
+                            <li>Hierarchical clustering</li>
+                            <li>DBSCAN</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Dimensionality Reduction</h4>
+                        <ul>
+                            <li>PCA (deep dive)</li>
+                            <li>t-SNE basics</li>
+                            <li>Autoencoders (introduction)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Customer Segmentation
+                </div>
+            </div>
+        </div>
+
+        <div id="round3" class="tab-content">
+            <div class="round-header">
+                <h2>Round 3: Neural Networks Fundamentals</h2>
+            </div>
+            <p class="round-description">Deep understanding of how neural networks work from mathematical foundations</p>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Deep Learning Basics</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Perceptron & MLP</h4>
+                        <ul>
+                            <li>Mathematical formulation</li>
+                            <li>Activation functions (Sigmoid, Tanh, ReLU)</li>
+                            <li>Why ReLU solves Vanishing Gradient problem</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Backpropagation</h4>
+                        <ul>
+                            <li>Mathematical derivation</li>
+                            <li>Applying chain rule</li>
+                            <li>Computational graph</li>
+                            <li>Loss functions (MSE, Cross-entropy)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Build Neural Network from Scratch
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Training Neural Networks</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Optimization Algorithms</h4>
+                        <ul>
+                            <li>SGD, Momentum</li>
+                            <li>RMSprop, Adam</li>
+                            <li>Mathematical comparison</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Regularization Techniques</h4>
+                        <ul>
+                            <li>Dropout (mathematical intuition)</li>
+                            <li>Batch Normalization</li>
+                            <li>L1/L2 Regularization</li>
+                            <li>Weight Initialization (Xavier, He)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Deep Neural Network on MNIST using TensorFlow
+                </div>
+            </div>
+        </div>
+
+        <div id="round4" class="tab-content">
+            <div class="round-header">
+                <h2>Round 4: Convolutional Networks - Computer Vision</h2>
+            </div>
+            <p class="round-description">Learn image processing and computer vision using convolutional neural networks</p>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>CNN Architecture</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Convolution Operation</h4>
+                        <ul>
+                            <li>Mathematical formulation</li>
+                            <li>Filters, Kernels, Stride, Padding</li>
+                            <li>Feature maps</li>
+                            <li>Pooling layers</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>CNN Architectures</h4>
+                        <ul>
+                            <li>LeNet, AlexNet, VGG</li>
+                            <li>ResNet (Skip Connections)</li>
+                            <li>Transfer Learning</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Image Classification (CIFAR-10 or Custom Dataset)
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Advanced Computer Vision</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Object Detection</h4>
+                        <ul>
+                            <li>YOLO, R-CNN concepts</li>
+                            <li>Image Segmentation (basics)</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Advanced Techniques</h4>
+                        <ul>
+                            <li>Data Augmentation</li>
+                            <li>Batch Normalization in CNNs</li>
+                            <li>Depthwise Separable Convolutions</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Object Detection or Image Segmentation
+                </div>
+            </div>
+        </div>
+
+        <div id="round5" class="tab-content">
+            <div class="round-header">
+                <h2>Round 5: Recurrent Networks - Natural Language Processing</h2>
+            </div>
+            <p class="round-description">Understanding sequence and text processing using RNN and LSTM</p>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>RNN & LSTM</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Sequence Models</h4>
+                        <ul>
+                            <li>Recurrent connections (mathematical formulation)</li>
+                            <li>Backpropagation Through Time</li>
+                            <li>Vanishing/Exploding Gradients problems</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>LSTM & GRU</h4>
+                        <ul>
+                            <li>Gate mechanisms (mathematically)</li>
+                            <li>Cell State vs Hidden State</li>
+                            <li>Bidirectional RNNs</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Text Generation or Sentiment Analysis
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>NLP Fundamentals</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Text Processing</h4>
+                        <ul>
+                            <li>Tokenization, Stemming, Lemmatization</li>
+                            <li>Word Embeddings</li>
+                            <li>Word2Vec (CBOW, Skip-gram)</li>
+                            <li>GloVe - Mathematical intuition</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Sequence-to-Sequence Models</h4>
+                        <ul>
+                            <li>Encoder-Decoder architecture</li>
+                            <li>Attention mechanism</li>
+                            <li>Mathematical formulation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Machine Translation or Chatbot
+                </div>
+            </div>
+        </div>
+
+        <div id="round6" class="tab-content">
+            <div class="round-header">
+                <h2>Round 6: Advanced Deep Learning</h2>
+            </div>
+            <p class="round-description">Explore the latest techniques in deep learning and artificial intelligence</p>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Transformers & Modern NLP</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Attention is All You Need</h4>
+                        <ul>
+                            <li>Self-Attention (mathematical derivation)</li>
+                            <li>Multi-head Attention</li>
+                            <li>Positional Encoding</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Modern Models</h4>
+                        <ul>
+                            <li>BERT & GPT overview</li>
+                            <li>Transfer Learning in NLP</li>
+                            <li>Fine-tuning pre-trained models</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <span class="project-icon"></span>
+                    <strong>Project:</strong> Fine-tuning a Pre-trained Model
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-header">
+                    <h3>Advanced Topics</h3>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h4>Generative Models</h4>
+                        <ul>
+                            <li>GANs basics (Generator vs Discriminator)</li>
+                            <li>VAE introduction</li>
+                        </ul>
+                    </div>
+                    <div class="topic-card">
+                        <h4>Additional Topics</h4>
+                        <ul>
+                            <li>Reinforcement Learning basics</li>
+                            <li>Model deployment</li>
+                            <li>ONNX, TensorFlow Lite</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-box final-project">
+                    <span class="project-icon"></span>
+                    <strong>Final Project:</strong> Comprehensive project combining everything you learned
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>The learning journey begins with a single step - start now and stay persistent!</p>
+            <div class="footer-credits">
+                <p class="created-by">Created by: Ziad El-Sayed Ibrahim</p>
+                <p class="dedication">معمولة بنية صدقة جارية على روح صديقي زياد سيد محمد</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
